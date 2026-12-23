@@ -75,6 +75,10 @@ Run with `--submit` to add your domain. Cards sorted by email count.
 
 Results cached in `./cache.db` (SQLite, 24h TTL). Cache key: domain name. Override with `--no-cache` or tune with `--ttl HOURS`.
 
+## Alternatives to crt.sh
+
+The harvester tool's only default source was crt.sh, which was unreliable on 2026-12-23. [docs/CRT-SH-ALTERNATIVES.md](docs/CRT-SH-ALTERNATIVES.md) lists the tested free sources (Cert Spotter, AnubisDB, HackerTarget and others) with live results, limits and the fallback plan.
+
 ## License
 
 MIT
