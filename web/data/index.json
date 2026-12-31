@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T09:04:25Z",
+  "generated_at": "2026-12-31T09:02:34Z",
   "total_domains": 1,
-  "total_scans": 192,
+  "total_scans": 193,
   "domains": [
     {
       "domain": "nmap.org",
       "display_name": "fmfalgun",
       "display_loc": "Chennai, India",
-      "queried_at": "2026-12-30T09:04:25Z",
-      "last_refreshed": "2026-12-30T09:04:25Z",
+      "queried_at": "2026-12-31T09:02:34Z",
+      "last_refreshed": "2026-12-31T09:02:34Z",
       "email_count": 4,
       "host_count": 11,
       "ip_count": 3,
